@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+     <!-- Ici on relie le fichier CSS externe pour appliquer le style -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body> 
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Thank you for studying with us! Please take a minute to rate us so we can serve you better.</p>
+
+    <div class="menu">
+      <form id="survey-form">
+         <!-- Champ texte obligatoire -->
+        <label id="name-label" for="name"> 
+          Name 
+          <input id="name" type="text" placeholder="Enter your name" required />
+        </label>
+     <!-- Champ email obligatoire avec vérification du format -->
+        <label id="email-label"> 
+          Email 
+          <input id="email" type="email" placeholder="Enter your email" required>
+        </label>
+      <!-- Champ numérique avec valeur minimum et maximum -->
+        <label id="number-label"> 
+          Age 
+          <input id="number" type="number" min="13" max="120" placeholder="Enter your age">
+        </label>
+       <!-- Menu déroulant pour choisir une option -->
+        <legend>Which option best describes your current position?</legend>
+        <select id="dropdown" name="dropdown">
+          <option value="">Select your current position</option>
+          <option value="1">Student</option>
+          <option value="2">Homeschooler</option>
+          <option value="3">Worker</option>
+          <option value="4">Other</option>
+        </select>
+     <!-- Groupe de boutons radio : une seule réponse possible -->
+        <legend>How did you hear about us?</legend>
+        <label><input type="radio" value="1" name="discover" class="inline" checked> Family or friends</label>
+        <label><input type="radio" value="2" name="discover" class="inline"> Social media</label>
+        <label><input type="radio" value="3" name="discover" class="inline"> News, article, or blog</label> 
+        <label><input type="radio" value="4" name="discover" class="inline"> Other</label> 
+       <!-- Autre groupe de boutons radio -->
+        <legend>What are your motivations for learning languages?</legend>
+        <label><input type="radio" value="1" name="motivation" class="inline" checked> To help with my studies</label>
+        <label><input type="radio" value="2" name="motivation" class="inline"> To boost my career</label>
+        <label><input type="radio" value="3" name="motivation" class="inline"> To prepare for a trip</label> 
+        <label><input type="radio" value="4" name="motivation" class="inline"> Just for fun</label> 
+        <label><input type="radio" value="5" name="motivation" class="inline"> Other</label> 
+     <!-- Cases à cocher : plusieurs réponses possibles -->
+        <legend>Which languages would you like to see improved?</legend>
+        <label><input type="checkbox" value="1" class="inline"> English</label>
+        <label><input type="checkbox" value="2" class="inline"> Italian</label>
+        <label><input type="checkbox" value="3" class="inline"> German</label>
+        <label><input type="checkbox" value="4" class="inline"> French</label>
+        <label><input type="checkbox" value="5" class="inline"> Spanish</label>
+      <!-- Zone de texte multilignes -->
+        <label for="bio">Any comments or suggestions? 
+          <textarea id="bio" placeholder="Enter your comment here..."></textarea>
+        </label>
+      <!-- Bouton pour envoyer le formulaire -->
+        <input id="submit" type="submit" value="Submit" />
+      </form>
+    </div>
+  </body>
+</html>
